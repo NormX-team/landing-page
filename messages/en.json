@@ -1,0 +1,81 @@
+{
+  "Navbar": {
+    "our-story": "Our Story",
+    "integrations": "Integrations",
+    "our-services": "Our Services",
+    "benefits": "Why Choose Us?",
+    "pricing": "Pricing",
+    "contact": "Contact"
+  },
+  "HeroSection": {
+    "title1": "One System",
+    "title2": "Total Control",
+    "subtitle": "Our comprehensive platform is designed to understand the specific details of your business, simplifying management processes and enhancing overall performance.",
+    "requestBtn": "Request a Quote"
+  },
+  "OurStorySection": {
+    "we": "We",
+    "title1": "develop technology",
+    "title2": "to create harmony between people and their work.",
+    "p1": "Our journey began with a simple yet fundamental question!",
+    "question": "Why should systems be complex when their purpose is to simplify?",
+    "p2": "From that question, we built our mission not merely to develop systems, but to redefine the way organizations operate and grow. Every line of code we write brings digital transformation closer, making it more intuitive, seamless, and human-centered.",
+    "p3-1": "We don’t just build systems.",
+    "p3-2": "We design a new operational language for modern enterprises.",
+    "years-of-experience": "Years of Experience",
+    "successful-projects": "Successful Projects",
+    "custom-systems": "Custom Systems"
+  },
+  "IntegrationsSection": {
+    "title": "Seamless integration with your favorite",
+    "p": "Everything you need to manage your business intelligently, in one platform that speaks your language."
+  },
+  "ServicesSection": {
+    "title": "Our Services",
+    "p": "Manage your company’s resources from one place — accounting, sales, finance, HR, inventory, manufacturing, and more.",
+    "s0-title": "ERP Systems",
+    "s0-p": "Comprehensive management. Clearer vision. Faster decisions.",
+    "s1-title": "Custom System Development",
+    "s1-p": "Tailor-made software solutions designed around the unique way your business operates.",
+    "s2-title": "E-Commerce Solutions",
+    "s2-p": "Professional online stores fully integrated with payment, shipping, and order management systems.",
+    "s3-title": "Web Development",
+    "s3-p": "Interactive websites that reflect your brand identity and deliver an exceptional user experience."
+  },
+  "BenefitsSection": {
+    "q": "Why Choose Us?",
+    "p": "Smart, seamless integration with your current tools",
+    "t1": "Fast implementation with zero complexity",
+    "t2": "Instant, human-centered technical support",
+    "t3": "Simple interfaces with powerful depth",
+    "t4": "Scalable systems that grow with your business"
+  },
+  "PricingSection": {
+    "title": "Pricing Plans",
+    "p": "Because every business is unique, we designed flexible plans that fit all needs.",
+    "btn": "Get Started",
+    "month": "month",
+    "users": "Users",
+    "storage": "GB backup storage",
+    "support1": "Phone & email support",
+    "support2": "General support",
+    "support3": "Priority in support",
+    "p1-title": "Starter Plan",
+    "p1-d": "Ideal for small and medium businesses",
+    "p2-title": "Professional Plan",
+    "p2-d": "Advanced features and dedicated support.",
+    "p3-title": "Enterprise",
+    "p3-d": "Everything your organization needs, fully customized"
+  },
+  "ContactSection": {
+    "t": "One call could change the way you run your business.",
+    "d": "Let’s discuss your needs and build the perfect solution together.",
+    "call-us": "Call us",
+    "mail-us": "Mail Us"
+  },
+  "FooterSection": {
+    "call-us": "Call us",
+    "mail-us": "Mail Us",
+    "rights": "All rights reserved to"
+  }
+}
